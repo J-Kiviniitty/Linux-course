@@ -1,0 +1,10 @@
+Linux Admin, Week 7
+Assignment C, known vulnerabilities from CISA:
+
+1 JetBrains TeamCity contained vulnerability concerning deserialization of untrusted data. This means that an application may take a serialized stream of bytes or text from an untrusted source and rebuild it into an object without validating its safety.  By this an attacker can manipulate data to alter program logic and cause serious harm. 
+As TeamCity is released 2006 and widely used centralized platform for DevOps the vulnerability was critical and it was known to be used in illegal activities according to CITES. The vulnerability was added to the CITES list on 05.08.2026 and issue was fixed on 08.08.2026.
+
+2 SonicWall SMA1000 Appliances contained a code injection vulnerability which could enable a remote authenticated attacker as administrator. The main cause for the vulnerability was post-authentication improper control of generation of code. 
+This was a critical and used vulnerability as SonicWall provides advanced secure access gateway service and appliances.The vulnerability was added to the CITES list on 14.07.2026 and fixed on 17.07.2026. 
+
+
