@@ -1,0 +1,12 @@
+Linux Admin, Week 7
+Assignment D
+
+Node.js Vulnerability:
+Unidici websocket client vulnerability. Unidici is an HTTP client library for Node.js and it had a vulnerability to denial of service via unbounded automatic PONG buffering. It could be used to exhaust process memory by a compromised WebSocket server. A server that streams small PING frames while never reading the client's PONGs makes the outbound write queue and heap grow without bound until the Node.js process runs out of memory and terminates.
+This vulnerability was published on 15.10.2026.
+
+Nginx Vulnerability:
+When NGINX Plus or NGINX Open Source is configured as a mail proxy, undisclosed traffic can cause a use-after-free in an nginx worker process. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. A remote unauthenticated attacker may crash an nginx worker process or corrupt its memory, disrupting service. Remote code execution is a potential impact.
+This vulnerability was published on 18.11.2026
+
+
